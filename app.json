@@ -41,7 +41,7 @@
       "typedRoutes": true
     },
     "extra": {
-      "apiBaseUrl": "https://solenghia.com"
+      "apiBaseUrl": "https://backend-note-4t11.onrender.com"
     }
   }
 }

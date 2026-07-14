@@ -13,15 +13,15 @@ const getBaseUrl = () => {
     return process.env.EXPO_PUBLIC_API_BASE_URL;
   }
 
+  const configuredUrl = Constants.expoConfig?.extra?.apiBaseUrl;
+  if (configuredUrl) {
+    return configuredUrl;
+  }
+
   const hostUri = Constants.expoConfig?.hostUri;
   if (hostUri) {
     const ip = hostUri.split(':')[0];
     return `http://${ip}:5050`;
-  }
-
-  const configuredUrl = Constants.expoConfig?.extra?.apiBaseUrl;
-  if (configuredUrl) {
-    return configuredUrl;
   }
 
   return 'https://solenghia.com';
